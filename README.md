@@ -6,6 +6,14 @@
 
 ---
 
+## 直接下载安装（Android 10+）
+
+- **Release APK（v1.0.0，4.5 MB）**：[点击下载 TimeSeek-v1.0.0-release.apk](https://github.com/eimiko319-bot/TimeSeek/raw/v1.0.0/releases/TimeSeek-v1.0.0-release.apk)
+- **SHA-256 校验值**：`34e8e61a4c07d50c21a35df27d5cd58b5d7cf7e54c78188fca215d2106b6aa66`
+- **包名 / 版本**：`com.timeseek.app` / `v1.0.0`（`minSdk 29`，`targetSdk 35`）
+
+---
+
 ## 核心特性
 
 1. **纯数字从右向左时长输入**
