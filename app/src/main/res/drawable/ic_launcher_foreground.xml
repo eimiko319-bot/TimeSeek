@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle inner glow behind dial -->
+    <path
+        android:fillColor="#24FFFFFF"
+        android:pathData="M51,51m-21,0a21,21 0,1 1,42 0a21,21 0,1 1,-42 0" />
+
+    <!-- Clock / magnifying lens ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M51,30 A21,21 0 1,1 50.99,30 Z"
+        android:strokeWidth="4.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Search handle extending from bottom-right of lens -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M66.2,66.2 L77.5,77.5"
+        android:strokeWidth="6.0"
+        android:strokeColor="#E8E1FF"
+        android:strokeLineCap="round" />
+
+    <!-- Minimal clock tick marks at 12, 3, 6, 9 o'clock -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M51,34.5 L51,37.8 M67.5,51 L64.2,51 M51,67.5 L51,64.2 M34.5,51 L37.8,51"
+        android:strokeWidth="2.4"
+        android:strokeColor="#DDD4FF"
+        android:strokeLineCap="round" />
+
+    <!-- Centered rounded video play triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46.5,43.8 C46.5,42.3 48.1,41.4 49.4,42.2 L60.2,49.4 C61.3,50.1 61.3,51.9 60.2,52.6 L49.4,59.8 C48.1,60.6 46.5,59.7 46.5,58.2 Z" />
+</vector>

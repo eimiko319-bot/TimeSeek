@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">时寻</string>
+    <string name="app_tagline">本地视频时长搜索</string>
+
+    <!-- Top bar & actions -->
+    <string name="action_refresh">刷新媒体库</string>
+    <string name="action_settings">设置</string>
+    <string name="action_back">返回</string>
+    <string name="action_clear">清空</string>
+    <string name="action_share">分享</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_confirm">确定</string>
+    <string name="action_close">关闭</string>
+
+    <!-- Search input -->
+    <string name="search_mode_single">单时长搜索</string>
+    <string name="search_mode_range">区间搜索</string>
+    <string name="input_placeholder_digits">输入纯数字，如 735 → 07:35</string>
+    <string name="input_hint_rule">纯数字从右向左解析（时:分:秒），无需冒号</string>
+    <string name="target_duration_label">目标时长</string>
+    <string name="range_min_label">最短时长</string>
+    <string name="range_max_label">最长时长</string>
+    <string name="range_min_placeholder">如 650</string>
+    <string name="range_max_placeholder">如 710</string>
+
+    <!-- Validation errors -->
+    <string name="error_invalid_seconds">秒数无效（%1$d）：必须在 00 至 59 之间</string>
+    <string name="error_invalid_minutes">分钟无效（%1$d）：必须在 00 至 59 之间</string>
+    <string name="error_invalid_minutes_and_seconds">分钟（%1$d）与秒数（%2$d）均须在 00 至 59 之间</string>
+    <string name="error_too_long">最多支持输入 6 位数字（时分秒）</string>
+    <string name="error_invalid_characters">仅支持输入数字（0–9）</string>
+    <string name="error_reverse_range">最短时长（%1$s）不能大于最长时长（%2$s）</string>
+    <string name="hint_range_incomplete">请输入最短时长和最长时长开始检索</string>
+
+    <!-- Tolerances -->
+    <string name="tolerance_section_title">搜索容差</string>
+    <string name="tolerance_exact">精确</string>
+    <string name="tolerance_1s">±1秒</string>
+    <string name="tolerance_3s">±3秒</string>
+    <string name="tolerance_5s">±5秒</string>
+    <string name="tolerance_10s">±10秒</string>
+    <string name="tolerance_20s">±20秒</string>
+    <string name="tolerance_30s">±30秒</string>
+    <string name="tolerance_1m">±1分钟</string>
+    <string name="tolerance_custom">自定义</string>
+    <string name="tolerance_custom_seconds">±%1$d秒</string>
+    <string name="tolerance_custom_minutes">±%1$d分钟</string>
+
+    <!-- Custom tolerance dialog -->
+    <string name="custom_tolerance_title">自定义容差</string>
+    <string name="custom_tolerance_value_label">容差数值</string>
+    <string name="custom_tolerance_unit_seconds">秒</string>
+    <string name="custom_tolerance_unit_minutes">分钟</string>
+    <string name="custom_tolerance_error">请输入正整数（最大 1440 分钟 / 86400 秒）</string>
+
+    <!-- Actual search range display -->
+    <string name="search_range_exact">精确搜索：显示时长为 %1$s 的视频</string>
+    <string name="search_range_fuzzy">搜索范围：%1$s — %2$s</string>
+    <string name="search_range_interval">区间范围：%1$s — %2$s（含边界，不叠加容差）</string>
+    <string name="search_range_idle">输入时长即可检索本地已索引的 %1$d 个视频</string>
+
+    <!-- Results & sorting -->
+    <string name="results_count_zero">共 0 个视频</string>
+    <string name="results_count_one">共 1 个视频</string>
+    <string name="results_count_many">共 %1$d 个视频</string>
+    <string name="sort_closest">匹配程度优先</string>
+    <string name="sort_duration_asc">视频时长升序</string>
+    <string name="sort_duration_desc">视频时长降序</string>
+    <string name="sort_newest">最新优先</string>
+    <string name="sort_oldest">最旧优先</string>
+    <string name="diff_exact">精准</string>
+    <string name="unknown_album">本地存储</string>
+
+    <!-- Empty & status states -->
+    <string name="empty_prompt_title">输入时长，快速寻片</string>
+    <string name="empty_prompt_subtitle">例如输入 735 代表 07:35，输入 10230 代表 01:02:30</string>
+    <string name="empty_library_title">未发现本地视频</string>
+    <string name="empty_library_subtitle">当前本地相册中没有已索引的视频文件。</string>
+    <string name="no_results_title">未找到匹配视频</string>
+    <string name="no_results_subtitle">在 %1$s 范围内未找到视频。</string>
+    <string name="action_widen_tolerance">扩大容差至 %1$s</string>
+    <string name="loading_library">正在读取本地视频元数据…</string>
+
+    <!-- Permissions -->
+    <string name="permission_title">需要读取视频权限</string>
+    <string name="permission_description">时寻仅在本地离线读取视频时长、相册目录和日期等元数据，绝不修改、上传或采集你的任何视频与隐私数据。</string>
+    <string name="permission_grant_button">授予视频访问权限</string>
+    <string name="permission_settings_button">前往系统设置授权</string>
+    <string name="permission_partial_banner">当前仅授权访问部分视频，仅可检索已选中的视频。</string>
+    <string name="permission_manage_button">管理权限</string>
+
+    <!-- Video player -->
+    <string name="player_play">播放</string>
+    <string name="player_pause">暂停</string>
+    <string name="player_rotate">切换横竖屏</string>
+    <string name="player_share_chooser">分享视频</string>
+    <string name="player_error_title">无法播放该视频</string>
+    <string name="player_error_subtitle">视频可能已在应用外被删除、移动，或格式不受支持。</string>
+    <string name="player_error_refresh">刷新列表并返回</string>
+
+    <!-- Settings -->
+    <string name="settings_title">设置</string>
+    <string name="settings_section_appearance">外观与语言</string>
+    <string name="settings_section_search">搜索与播放</string>
+    <string name="settings_section_about">关于</string>
+    <string name="settings_theme">主题模式</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色模式</string>
+    <string name="theme_dark">深色模式</string>
+    <string name="settings_language">应用语言</string>
+    <string name="language_system">跟随系统</string>
+    <string name="language_zh_cn">简体中文</string>
+    <string name="language_en">English</string>
+    <string name="settings_default_tolerance">默认搜索容差</string>
+    <string name="settings_default_sort">默认排序方式</string>
+    <string name="settings_autoplay_single">仅找到一个视频时自动播放</string>
+    <string name="settings_autoplay_single_desc">仅在主动提交搜索且匹配结果唯一时自动开播</string>
+    <string name="settings_version">应用版本</string>
+    <string name="settings_licenses">开源许可信息</string>
+    <string name="licenses_content">时寻（TimeSeek）是一款纯离线本地视频时长搜索工具，使用了以下开源组件：\n\n• Kotlin 标准库与协程（Apache License 2.0）\n• AndroidX Core、AppCompat、Lifecycle、Activity、DataStore（Apache License 2.0）\n• Jetpack Compose 与 Material 3（Apache License 2.0）\n• AndroidX Media3 ExoPlayer 与 UI（Apache License 2.0）</string>
+</resources>
